@@ -1,3 +1,10 @@
+// Polyfills required by @solana/web3.js on React Native / Hermes. These
+// must be imported before anything from @solana/web3.js runs.
+import "react-native-get-random-values";
+import { Buffer } from "buffer";
+// @ts-expect-error — globalThis polyfill assignment in RN
+if (typeof globalThis.Buffer === "undefined") globalThis.Buffer = Buffer;
+
 import "../global.css";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
