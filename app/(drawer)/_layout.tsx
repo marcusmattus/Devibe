@@ -22,6 +22,7 @@ export default function DrawerLayout() {
       }}
     >
       <Drawer.Screen name="index" options={{ title: "Home" }} />
+      <Drawer.Screen name="terminal" options={{ title: "Terminal" }} />
       <Drawer.Screen name="projects" options={{ title: "Projects" }} />
       <Drawer.Screen name="workspace" options={{ title: "Workspace" }} />
       <Drawer.Screen name="agents" options={{ title: "Agents" }} />

@@ -33,7 +33,7 @@ export function HeroSection() {
           textAlign: "center",
         }}
       >
-        What do you want to build today?
+        Vibe-code Solana mobile apps.
       </Text>
       <Text
         style={{
@@ -44,7 +44,7 @@ export function HeroSection() {
           paddingHorizontal: 32,
         }}
       >
-        Describe your app and let AI agents generate code + cloud infrastructure
+        Built for the Seeker — free templates, USDC payments, yield-bearing escrow.
       </Text>
 
       <View

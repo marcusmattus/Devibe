@@ -10,6 +10,7 @@ import {
   Sparkles,
   Star,
   ChevronRight,
+  Terminal,
 } from "lucide-react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { colors, radius } from "../../constants/theme";
@@ -17,6 +18,7 @@ import { useProjectStore } from "../../stores/projectStore";
 
 const NAV_ITEMS = [
   { route: "index", label: "Home", icon: Home },
+  { route: "terminal", label: "Terminal", icon: Terminal },
   { route: "projects", label: "Projects", icon: FolderKanban },
   { route: "workspace", label: "Workspace", icon: Sparkles },
   { route: "agents", label: "Agents", icon: Bot },
@@ -64,7 +66,7 @@ export function DrawerContent({ state, navigation }: DrawerContentProps) {
           </LinearGradient>
           <View>
             <Text style={{ color: colors.text, fontSize: 18, fontWeight: "700" }}>DeVibe</Text>
-            <Text style={{ color: colors.purple, fontSize: 11, fontWeight: "600" }}>CLOUD MOBILE</Text>
+            <Text style={{ color: colors.purple, fontSize: 11, fontWeight: "600" }}>SOLANA SEEKER</Text>
           </View>
         </View>
 
